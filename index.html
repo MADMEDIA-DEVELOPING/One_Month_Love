@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O lună cu Flori 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="heartsCanvas"></canvas>
+
+  <!-- ECRAN 1: INTRO -->
+  <section class="screen intro-screen active" id="introScreen">
+    <div class="intro-content">
+      <div class="big-heart">💗</div>
+      <p class="eyebrow">O lună de noi 💫</p>
+      <h1>O lună cu <span class="name">Flori</span></h1>
+      <p class="intro-copy">
+        Iubito, am pregătit un mic joc pentru tine.<br />
+        Fiecare inimioară ascunde o amintire de-a noastră. 🥰
+      </p>
+      <button class="btn-main" id="startBtn">
+        Începe jocul <span class="btn-heart">💘</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ECRAN 2: JOCUL -->
+  <section class="screen game-screen" id="gameScreen">
+    <header class="game-header">
+      <h2>Alege o inimioară 💕</h2>
+      <div class="progress-wrap">
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <span class="progress-text" id="progressText">0 / 8 amintiri</span>
+      </div>
+    </header>
+    <div class="card-grid" id="cardGrid"></div>
+    <p class="hint">Apasă pe inimioare ca să deblochezi amintirile 😉</p>
+  </section>
+
+  <!-- POPUP POZĂ + MESAJ -->
+  <div class="reveal-overlay" id="revealOverlay">
+    <div class="reveal-card" id="revealCard">
+      <div class="polaroid">
+        <img id="revealImg" src="" alt="Noi doi 💗" />
+        <p class="polaroid-caption" id="revealMsg"></p>
+      </div>
+      <button class="btn-main small" id="closeReveal">Mai vreau! 💖</button>
+    </div>
+  </div>
+
+  <!-- ECRAN 3: FINAL / COLAJ -->
+  <section class="screen final-screen" id="finalScreen">
+    <div class="final-header">
+      <h2>💗 O lună. Prima dintre multe. 💗</h2>
+      <p class="final-msg">
+        Flori, o lună cu tine a trecut ca o zi frumoasă.<br />
+        Mulțumesc pentru fiecare zâmbet, fiecare îmbrățișare și fiecare moment din pozele astea.<br />
+        <span class="handwritten">Te iubesc! — Mădălin 💘</span>
+      </p>
+    </div>
+    <div class="collage" id="collage"></div>
+    <button class="btn-main" id="replayBtn">Încă o dată de la început 🔁</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
